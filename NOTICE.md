@@ -66,8 +66,33 @@ to the license above:
   > POSSIBILITY OF SUCH DAMAGE.
 
 - The bivariate normal cdf in `src/normal.rs` (`Bvn`, `bvn_upper`, `bvn_cdf`) translates Alan Genz's Fortran
-  routine BVND (tvpack.f; Genz 2004). Genz distributes his Fortran software under a BSD-style license with the
-  same three conditions and disclaimer as above ("Copyright (C) Alan Genz, All rights reserved"; the exact
-  wording and year are in the header of tvpack.f, at http://www.math.wsu.edu/faculty/genz/software/software.html).
+  function BVND in tvpack.f (Genz 2004); its Gauss-Legendre points and weights are computed rather than copied.
+  tvpack.f carries the following notice, in the comments of its function TVTL. It is quoted from the Internet
+  Archive's copy of http://www.math.wsu.edu/faculty/genz/software/fort77/tvpack.f, which no longer resolves.
+
+  > Copyright (C) 2013, Alan Genz,  All rights reserved.
+  >
+  > Redistribution and use in source and binary forms, with or without
+  > modification, are permitted provided the following conditions are met:
+  >   1. Redistributions of source code must retain the above copyright
+  >      notice, this list of conditions and the following disclaimer.
+  >   2. Redistributions in binary form must reproduce the above copyright
+  >      notice, this list of conditions and the following disclaimer in
+  >      the documentation and/or other materials provided with the
+  >      distribution.
+  >   3. The contributor name(s) may not be used to endorse or promote
+  >      products derived from this software without specific prior
+  >      written permission.
+  > THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  > "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  > LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+  > FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+  > COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+  > INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+  > BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+  > OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+  > ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+  > TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF USE
+  > OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 If you use this code, please cite the original authors above.

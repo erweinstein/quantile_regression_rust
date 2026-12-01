@@ -106,7 +106,7 @@ fn rules() -> &'static [(Vec<f64>, Vec<f64>); 3] {
     R.get_or_init(|| [gauss_legendre_half(6), gauss_legendre_half(12), gauss_legendre_half(20)])
 }
 
-/// Genz's BVNU for one correlation r, with everything that depends only on r computed once (the sines of the
+/// Genz's BVND for one correlation r, with everything that depends only on r computed once (the sines of the
 /// quadrature nodes for |r| < 0.925, and the nodes' xs and sqrt(1 - xs) otherwise). `upper` then gives the same
 /// numbers as evaluating the whole algorithm for each (h, k), with far fewer sin and sqrt calls; the rotated
 /// quantile regressions evaluate it once per observation at each of hundreds of (tau, rho) pairs.
@@ -220,7 +220,7 @@ impl Bvn {
     }
 }
 
-/// P(X > h, Y > k) for a standard bivariate normal pair with correlation r (Genz's BVNU).
+/// P(X > h, Y > k) for a standard bivariate normal pair with correlation r (Genz's BVND).
 pub fn bvn_upper(h: f64, k: f64, r: f64) -> f64 {
     Bvn::new(r).upper(h, k)
 }
