@@ -14,8 +14,12 @@ left out of the packaged crate.
 
 Genz published the file at http://www.math.wsu.edu/faculty/genz/software/fort77/tvpack.f. On 1 December 2026 that
 address, and the same path under http://www.math.wsu.edu/math/faculty/genz/, returned "page not found", so this
-copy was taken that day from the Internet Archive's (Wayback Machine) copy of the first address. It is
-byte-for-byte as retrieved, including trailing spaces:
+copy was taken that day from the Internet Archive's (Wayback Machine) snapshot of the first address made on
+3 February 2023 (timestamp 20230203100757):
+
+    https://web.archive.org/web/20230203100757/http://www.math.wsu.edu/faculty/genz/software/fort77/tvpack.f
+
+It is byte-for-byte as retrieved, including trailing spaces:
 
     SHA-256  ee6d3899ffa66ae1b2ede50748bf34279c0b45a55a889fa419c0055cb8241b66
     699 lines, ASCII
