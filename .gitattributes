@@ -1,0 +1,2 @@
+# Keep third-party files byte-for-byte (no line-ending conversion), so their recorded SHA-256 stays valid.
+third_party/** -text

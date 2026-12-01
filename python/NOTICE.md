@@ -68,7 +68,8 @@ to the license above:
 - The bivariate normal cdf in `src/normal.rs` (`Bvn`, `bvn_upper`, `bvn_cdf`) translates Alan Genz's Fortran
   function BVND in tvpack.f (Genz 2004); its Gauss-Legendre points and weights are computed rather than copied.
   tvpack.f carries the following notice, in the comments of its function TVTL. It is quoted from the Internet
-  Archive's copy of http://www.math.wsu.edu/faculty/genz/software/fort77/tvpack.f, which no longer resolves.
+  Archive's copy of http://www.math.wsu.edu/faculty/genz/software/fort77/tvpack.f, which no longer resolves; an
+  unmodified copy of the file, with where it came from, is kept in `third_party/genz/` (not part of the crate).
 
   > Copyright (C) 2013, Alan Genz,  All rights reserved.
   >
